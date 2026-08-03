@@ -1,0 +1,1 @@
+ضع شعارك باسم logo.png ثم ارفع المجلد إلى GitHub Pages أو Netlify.
